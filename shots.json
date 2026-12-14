@@ -1,0 +1,46 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=cover",
+    "shows": "Title and the decision instant: Conductor about to shove a brawler onto the red announced rails, tram headlight washing in, forecast panel live",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "file": "screenshots/1-cover.jpg",
+    "url": "game/index.html?shot=cover"
+  },
+  {
+    "name": "2-move.jpg",
+    "query": "?shot=move",
+    "shows": "Signalist selected with movement range highlighted, crew card, turn order and tram forecast",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "file": "screenshots/2-move.jpg",
+    "url": "game/index.html?shot=move"
+  },
+  {
+    "name": "3-push.jpg",
+    "query": "?shot=push",
+    "shows": "The tram crossing mid-board, sparks and -13 damage on the brawler shoved onto the rails",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "file": "screenshots/3-push.jpg",
+    "url": "game/index.html?shot=push"
+  },
+  {
+    "name": "4-victory.jpg",
+    "query": "?shot=victory",
+    "shows": "Victory settlement with S shift grade and statistics including tram kills",
+    "viewport": {
+      "width": 1280,
+      "height": 720
+    },
+    "file": "screenshots/4-victory.jpg",
+    "url": "game/index.html?shot=victory"
+  }
+]
